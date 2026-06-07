@@ -208,7 +208,7 @@ Archetype is an excellent beginner-friendly Windows machine that demonstrates ho
 
 Happy Hacking! 🚀
 
-My LinkedIn: [
+My LinkedIn: [www.linkedin.com/feed/update/urn:li:activity:7469517732640890881/]
 
 My X : [https://x.com/charisma1385/status/2063739903557476447]
 
